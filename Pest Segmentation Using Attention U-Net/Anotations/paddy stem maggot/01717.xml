@@ -1,0 +1,26 @@
+<annotation>
+	<folder>2</folder>
+	<filename>01717.jpg</filename>
+	<path>D:\ddrive\Rubixe Office Work\cl;ient projects\AI Pest control\content\new_image\2\01717.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>200</width>
+		<height>186</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>155</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>46</xmin>
+			<ymin>49</ymin>
+			<xmax>79</xmax>
+			<ymax>113</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,26 @@
+<annotation>
+	<folder>9</folder>
+	<filename>06368.jpg</filename>
+	<path>/home/dms32/Documents/junk/pest dataset/4-9-pest(2)/content/new_image/9/06368.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>352</width>
+		<height>247</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>small brown plant hopper</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>48</xmin>
+			<ymin>20</ymin>
+			<xmax>352</xmax>
+			<ymax>247</ymax>
+		</bndbox>
+	</object>
+</annotation>

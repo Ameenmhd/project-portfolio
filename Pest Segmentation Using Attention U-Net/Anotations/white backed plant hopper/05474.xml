@@ -1,0 +1,26 @@
+<annotation>
+	<folder>8</folder>
+	<filename>05474.jpg</filename>
+	<path>/home/dms32/Documents/junk/pest dataset/4-9-pest(2)/content/new_image/8/05474.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>198</width>
+		<height>218</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>8</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>34</xmin>
+			<ymin>35</ymin>
+			<xmax>169</xmax>
+			<ymax>206</ymax>
+		</bndbox>
+	</object>
+</annotation>

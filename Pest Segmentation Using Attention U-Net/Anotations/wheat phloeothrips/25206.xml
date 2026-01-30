@@ -1,0 +1,26 @@
+<annotation>
+	<folder>33</folder>
+	<filename>25206.jpg</filename>
+	<path>/home/dms32/Documents/junk/pest dataset/30-33-34-pest/content/new_image/33/25206.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>756</width>
+		<height>566</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>wheat blossom midge</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>79</xmin>
+			<ymin>39</ymin>
+			<xmax>575</xmax>
+			<ymax>254</ymax>
+		</bndbox>
+	</object>
+</annotation>

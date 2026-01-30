@@ -1,0 +1,26 @@
+<annotation>
+	<folder>30</folder>
+	<filename>24298.jpg</filename>
+	<path>/home/dms32/Documents/junk/pest dataset/30-33-34-pest/content/new_image/30/24298.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>455</width>
+		<height>280</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>30</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>176</xmin>
+			<ymin>74</ymin>
+			<xmax>302</xmax>
+			<ymax>178</ymax>
+		</bndbox>
+	</object>
+</annotation>

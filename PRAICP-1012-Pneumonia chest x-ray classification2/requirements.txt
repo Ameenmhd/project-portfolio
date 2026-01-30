@@ -1,0 +1,21 @@
+# Core
+tensorflow
+keras
+
+# Data + images
+numpy
+pandas
+pillow
+opencv-python
+
+# Visualization & utilities
+matplotlib
+seaborn
+tqdm
+
+# ML utilities / evaluation
+scikit-learn
+
+# Notebook / dev
+jupyter
+

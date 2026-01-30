@@ -1,0 +1,26 @@
+<annotation>
+	<folder>0</folder>
+	<filename>00393.jpg</filename>
+	<path>D:\ddrive\Rubixe Office Work\cl;ient projects\AI Pest control\content\new_image\0\00393.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>247</width>
+		<height>186</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>2018</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>74</xmin>
+			<ymin>100</ymin>
+			<xmax>152</xmax>
+			<ymax>131</ymax>
+		</bndbox>
+	</object>
+</annotation>

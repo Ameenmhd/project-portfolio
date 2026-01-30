@@ -1,0 +1,26 @@
+<annotation>
+	<folder>4</folder>
+	<filename>03059.jpg</filename>
+	<path>/home/dms32/Documents/junk/pest dataset/4-9-pest(2)/content/new_image/4/03059.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>409</width>
+		<height>577</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>rice leaf roller </name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>143</xmin>
+			<ymin>79</ymin>
+			<xmax>282</xmax>
+			<ymax>573</ymax>
+		</bndbox>
+	</object>
+</annotation>
