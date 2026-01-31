@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Vector DB
+faiss_index/
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/

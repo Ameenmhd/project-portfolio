@@ -1,15 +1,21 @@
+# Secrets
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# Python
 __pycache__/
 *.pyc
-.env
-.env.*
-.venv/
-venv/
-data/
-datasets/
-checkpoints/
-models/
-*.h5
-*.pt
-*.pth
-*.onnx
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Vector DB / ML artifacts
+faiss_index/
+vectorstore/
+*.pkl
+*.index
+models/
+datasets/

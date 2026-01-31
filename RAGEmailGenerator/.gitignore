@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Virtual env
+.venv/
+venv/
+
+# Vector store / embeddings
+vectorstore/
+*.pkl
+*.index
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
